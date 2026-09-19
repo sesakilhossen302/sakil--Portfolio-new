@@ -4,8 +4,8 @@
   "description": "S.E. Sakil Hossen - Flutter Mobile Application Developer Portfolio",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && node server.js"
   },
   "keywords": [
     "flutter",

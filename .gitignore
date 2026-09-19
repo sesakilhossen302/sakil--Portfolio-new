@@ -13,6 +13,6 @@ yarn-error.log*
 Thumbs.db
 
 # Temp IDE files
-.vscode/
 .idea/
 scratch/
+config.bat
